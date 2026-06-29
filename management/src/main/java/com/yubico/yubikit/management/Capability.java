@@ -33,7 +33,9 @@ public enum Capability {
   /** Identifies the HSMAUTH application. */
   HSMAUTH(0x0100),
   /** Identifies the FIDO2 (CTAP2) portion of the FIDO application. */
-  FIDO2(0x0200);
+  FIDO2(0x0200),
+  /** Identifies the Seedkeeper application (Satochip). */
+  SEEDKEEPER(0x1000);
 
   public final int bit;
 
