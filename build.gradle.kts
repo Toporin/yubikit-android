@@ -33,7 +33,7 @@ allprojects {
 }
 
 subprojects {
-    version = "3.1.1-SNAPSHOT"
+    version = "3.1.1-sk1"
     tasks.withType<Javadoc>().configureEach {
         (options as? StandardJavadocDocletOptions)?.addStringOption(
             "Xdoclint:all,-missing",

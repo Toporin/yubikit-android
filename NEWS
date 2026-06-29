@@ -1,3 +1,7 @@
+* Version 3.1.1-sk1 (Seedkeeper fork)
+ ** Fork of upstream YubiKit, based on upstream 3.1.1.
+ ** new:
+  - seedkeeper: added Seedkeeper capability and supporting functionality
 * Version 3.1.0 (released 2026-03-31)
  ** new:
   - fido: added fido-android-ui module with high-level Kotlin API for WebAuthn operations
